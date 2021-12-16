@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/w1jA2Ot.png" width="200" />
+<img src="https://i.imgur.com/w1jA2Ot.png" width="50" />
 
 Click on the cog icon at the top of the screen to invoke settings modal.
 
