@@ -8,4 +8,4 @@ Click on the cog icon at the top of the screen to invoke settings modal.
 * Set **Address discovery gap limit** to 100 or higher (beware, higher values lead to longer discovery times)
 * Proceeded to use the app as usual
 
-After clicking on **Check balance** button the app will attempt to search up to 100 addresses on account 1 for any available funds. You can check other accounts similarly by selecting a desired index value.
+After clicking on **+** button and selecting required coin(s) the app will attempt to search up to 100 addresses on account 1 for any available funds. You can check other accounts similarly by selecting a desired index value.
